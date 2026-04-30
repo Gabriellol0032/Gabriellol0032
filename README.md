@@ -19,10 +19,11 @@ Estudante apaixonado por tecnologia, focado em desenvolvimento web e automação
 
 ---
 
-### 📊 Minhas Estatísticas do GitHub
+### 📊 Minhas Estatísticas
+
 <p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Gabriellol0032&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriellol0032&layout=compact&langs_count=7&theme=dracula"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gabriello10032&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriello10032&layout=compact&theme=dracula" />
 </p>
 
 ---
